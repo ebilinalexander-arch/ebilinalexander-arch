@@ -48,7 +48,21 @@ AI technical support and machine learning.
 - Technical Documentation
 - Jira, Zendesk and Salesforce
 
-## Featured Project
+## Featured Projects
+### AI Customer Support Assistant
+
+Developed and deployed an interactive customer support chatbot using machine learning and NLP.
+
+- Six customer intent categories
+- TF-IDF and Logistic Regression
+- Rule-based sentiment analysis
+- Test accuracy: 66.67% on 12 samples
+- Interactive Streamlit application
+- Cloud deployment
+
+[View Project](https://github.com/ebilinalexander-arch/ai-customer-support-chatbot)
+
+[Try Live Application](https://ebilin-ai-support.streamlit.app/)
 
 ### Heart Disease Prediction Using Machine Learning
 
